@@ -1,0 +1,6 @@
+ZÄYYÄ DEV deployment package
+Platform: GitHub + Netlify
+Auth/database: Supabase Auth + PostgreSQL RLS
+AI: Groq via Netlify Functions
+Domain target: https://zayya.devs.li
+Preserves the supplied site design; no live deployment performed.
